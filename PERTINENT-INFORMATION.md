@@ -5,3 +5,6 @@ As the name suggests, this is a demonstration of one military application in whi
 
 # materials required.
 ![](https://user-images.githubusercontent.com/42865032/49564800-e0403300-f94a-11e8-9da6-023f40e4d6cf.PNG)
+
+# cost of the materials
+![](https://user-images.githubusercontent.com/42865032/49565160-437e9500-f94c-11e8-9a2c-6bbfa49bf95b.PNG)
